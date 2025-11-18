@@ -36,6 +36,9 @@ export default class User extends compose(BaseModel, AuthFinder) {
   @column.dateTime({ autoCreate: true, autoUpdate: true })
   declare updatedAt: DateTime | null
 
+  @column()
+  declare googleId: string | null
+
   // Gestion des tokens
   static accessTokens = DbAccessTokensProvider.forModel(User)
 
