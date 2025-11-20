@@ -1,5 +1,5 @@
 import type { HttpContext } from '@adonisjs/core/http'
-import { getAlert } from '#alerts/actions/get_alert'
+import { getAlert } from '#alerts/actions/alerts/get_alert'
 
 export default class ShowAlertController {
   public async show({ params, response }: HttpContext) {

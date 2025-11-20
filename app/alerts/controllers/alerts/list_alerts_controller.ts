@@ -1,5 +1,5 @@
 import type { HttpContext } from '@adonisjs/core/http'
-import { listAlerts } from '#alerts/actions/list_alerts'
+import { listAlerts } from '#alerts/actions/alerts/list_alerts'
 
 export default class ListAlertsController {
   public async index({ request, response }: HttpContext) {

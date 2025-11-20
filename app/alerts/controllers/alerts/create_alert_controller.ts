@@ -1,6 +1,6 @@
 import type { HttpContext } from '@adonisjs/core/http'
-import { createAlert } from '#alerts/actions/create_alert'
-import { createAlertValidator } from '#alerts/validators/create_alert_validator'
+import { createAlert } from '#alerts/actions/alerts/create_alert'
+import { createAlertValidator } from '#alerts/validators/alerts/create_alert_validator'
 
 export default class CreateAlertController {
   public async store({ request, response }: HttpContext) {
