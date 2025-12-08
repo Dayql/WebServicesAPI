@@ -55,6 +55,7 @@ export default defineConfig({
     () => import('#start/routes/auth'),
     () => import('#start/routes/admin'),
     () => import('#start/routes/alerts'),
+    () => import('#start/routes/parking'),
   ],
 
   /*

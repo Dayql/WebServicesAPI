@@ -63,4 +63,6 @@ export default await Env.create(new URL('../', import.meta.url), {
   */
   CITIZEN_ALERTS_API_KEY: Env.schema.string(),
   CITIZEN_ALERTS_BASE_URL: Env.schema.string(),
+  PARKING_API_KEY: Env.schema.string(),
+  PARKING_BASE_URL: Env.schema.string(),
 })
