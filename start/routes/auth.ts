@@ -9,7 +9,7 @@ const RefreshTokenController = () => import('#auth/controllers/refresh_token_con
 const LoginController = () => import('#auth/controllers/login_controller')
 const RegisterController = () => import('#auth/controllers/register_controller')
 const ForgotPasswordController = () => import('#auth/controllers/forgot_password_controller')
-
+const GoogleAuthController = () => import('#auth/controllers/google_auth_controller')
 
 // **Routes pour l'authentification**
 router
@@ -20,6 +20,8 @@ router
     router.post('/logout', [LogoutController, 'store']).use(middleware.auth())
     router.delete('/delete', [DeleteController, 'destroy']).use(middleware.auth())
     router.put('/update', [UpdateController, 'update']).use(middleware.auth())
+    router.get('/google/redirect', [GoogleAuthController, 'redirect'])
+    router.get('/google/callback', [GoogleAuthController, 'callback'])
   })
   .prefix('auth')
 

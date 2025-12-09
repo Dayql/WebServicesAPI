@@ -37,7 +37,8 @@ export default defineConfig({
     () => import('@adonisjs/lucid/database_provider'),
     () => import('@adonisjs/auth/auth_provider'),
     () => import('@adonisjs/mail/mail_provider'),
-    () => import('@adonisjs/limiter/limiter_provider')
+    () => import('@adonisjs/limiter/limiter_provider'),
+    () => import('@adonisjs/ally/ally_provider'),
   ],
 
   /*
@@ -53,6 +54,8 @@ export default defineConfig({
     () => import('#start/kernel'),
     () => import('#start/routes/auth'),
     () => import('#start/routes/admin'),
+    () => import('#start/routes/alerts'),
+    () => import('#start/routes/parking'),
   ],
 
   /*
